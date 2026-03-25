@@ -1,21 +1,25 @@
 # vr-vtaiwan
-日本語のREADMEはこちらです: [README.ja.md](README.ja.md)
 
-A virtual reality (VR) experience showcasing the vTaiwan government platform.
+VR vTaiwan
 
-## Demo
-View the demo at https://code4fukui.github.io/vr-vtaiwan/
+**Live demo**: https://code4fukui.github.io/vr-vtaiwan/
 
-## Features
-- Immersive VR environment to explore the vTaiwan platform
-- Provides an interactive way to learn about the vTaiwan government initiative
+## Technology Stack
 
-## Requirements
-This project requires a VR-enabled device and compatible web browser to view the demo.
+**Browser modules (ES imports):**
 
-## Usage
-1. Open the demo link in a VR-compatible web browser.
-2. Experience the virtual environment and learn about the vTaiwan platform.
+- [`egvr.js`](https://js.sabae.cc/egvr.js)
+
+
+## Installation & Setup
+
+No build step required. Clone the repository and open `index.html` in a browser,
+or visit the live demo at https://code4fukui.github.io/vr-vtaiwan/
+
+## Contributing
+
+Contributions are welcome. Please open an issue or pull request on GitHub.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+
+MIT License. See [LICENSE](./LICENSE) for details.
